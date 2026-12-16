@@ -1,4 +1,5 @@
 Ic0dak',icon:'🎧'},{title:'Boiadeira',artist:'Ana Castela',genre:'Sertanejo',id:'DyQ3McP4Two',icon:'🤠'},{title:'Sosseguei',artist:'Jorge & Mateus',genre:'Sertanejo',id:'vZcjAmfkemk',icon:'🤠'},{title:'Deixa a Vida Me Levar',artist:'Zeca Pagodinho',genre:'Samba',id:'1YowxWyEJnE',icon:'🥁'},{title:'Casa de Bamba',artist:'Martinho da Vila',genre:'Samba',id:'NRKJiOtnqrw',icon:'🥁'},{title:'Ainda Gosto de Você / Já Era',artist:'Sorriso Maroto, Ludmilla e Belo',genre:'Pagode',id:'of6fAGawnUc',icon:'🎤'},{title:'Meu Pedaço de Pecado',artist:'João Gomes',genre:'Forró',id:'D3944OIoFtQ',icon:'🪗'}];tracks.push(...[
+['SAD RESENHA','TURQUI4-M3ME e DJ Dispo','Funk','msdxje9XmvE','🎧'],
 ['MONTAGEM SOLAR OBSIDIANA (Ultra Slowed)','TURQUI4-M3ME e DJ YN4','Funk','_FrV4tsfjUs','🎧'],
 ['MONTAGEM PARADOX (Ultra Slowed)','Lucasdejong08, DJ JAYDA e TURQUI4-M3ME','Funk','Y-k3qE30nNk','🎧'],
 ['MONTAGEM BAIXA YOLANDA (Slowed)','TURQUI4-M3ME, DJ NRM e SoulFusi','Funk','zSFZOdun68A','🎧'],
